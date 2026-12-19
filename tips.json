@@ -1,5 +1,21 @@
 [
  {
+  "time": "12-19 11:20",
+  "text": "农业银行：个人养老金缴10元抽<b>5/8元微信立减金</b>，缴100抽18/80元",
+  "desc": "2026年当年新增缴存分档抽奖：满10元抽5元或8元、满100元抽18元或80元、满5000元抽58元或388元微信立减金，奖品有限先到先得，多家媒体12月上旬报道口径一致。注意：个人养老金账户全国只能开一个，缴进去的钱原则上要到退休等条件才能领，别只为立减金盲目开户缴存，本来就打算缴的再顺手抽；已在其他银行开户的参加不了农行这档。",
+  "steps": [
+   "打开农业银行 App，首页搜索「个人养老金」",
+   "进入个人养老金活动页，先确认活动档位和名额还在",
+   "确认自己是在农行开的个人养老金账户（没开过先想清楚再开）",
+   "按页面缴存10元及以上（想冲第二档缴满100元）",
+   "缴存后回到活动页抽奖，抽中按提示领取微信立减金",
+   "到微信-我-卡包-优惠券查看，用农行卡微信支付时抵扣"
+  ],
+  "deadline": "2026年12月31日（以App活动页面为准）",
+  "img": "https://raw.githubusercontent.com/danding276-lang/taoplanet-tips/main/img/tip-nonghang.b64.txt",
+  "u": ""
+ },
+ {
   "time": "12-19 11:05",
   "text": "浦发银行：首开个人养老金缴1元，次月领<b>36元微信立减金</b>",
   "desc": "首次在浦发开立个人养老金账户并缴存1元及以上、且不撤回，次月可领36元微信立减金，每月限1万份先到先得，活动至12月31日。注意：个人养老金账户全国只能开一个，已在其他银行开过的参加不了首开礼；缴进去的钱原则上要到退休等条件才能领，别只为36元盲目开户，本来就打算开的再顺手拿。单笔缴1000元以上另有抽18-188元立减金机会，以App页面为准。",
@@ -11,7 +27,8 @@
    "到微信-我-卡包-优惠券查看，用浦发卡微信支付时抵扣"
   ],
   "deadline": "2026年12月31日（立减金次月领取）",
-  "u": ""
+  "u": "",
+  "img": "https://raw.githubusercontent.com/danding276-lang/taoplanet-tips/main/img/tip-pufa.b64.txt"
  },
  {
   "time": "12-19 11:05",
@@ -25,7 +42,8 @@
    "到微信-我-卡包-优惠券查看，用平安卡微信支付时抵扣"
   ],
   "deadline": "2026年12月31日（每周三抽）",
-  "u": ""
+  "u": "",
+  "img": "https://raw.githubusercontent.com/danding276-lang/taoplanet-tips/main/img/tip-pingan.b64.txt"
  },
  {
   "time": "12-19 11:05",
@@ -39,7 +57,8 @@
    "单笔车费满1元自动立减0.99元"
   ],
   "deadline": "2026年12月31日",
-  "u": ""
+  "u": "",
+  "img": "https://raw.githubusercontent.com/danding276-lang/taoplanet-tips/main/img/tip-gonghang.b64.txt"
  },
  {
   "time": "12-19 10:52",
@@ -68,7 +87,8 @@
    "消费满200元时按券面规则抵扣，过期和适用商户以券面为准"
   ],
   "deadline": "2026年12月31日",
-  "u": ""
+  "u": "",
+  "img": "https://raw.githubusercontent.com/danding276-lang/taoplanet-tips/main/img/tip-minsheng.b64.txt"
  },
  {
   "time": "12-19 10:55",
@@ -96,7 +116,8 @@
    "兑换后等到账短信，话费一般24小时内到账"
   ],
   "deadline": "年末积分到期前（以运营商回复为准）",
-  "u": ""
+  "u": "",
+  "img": "https://raw.githubusercontent.com/danding276-lang/taoplanet-tips/main/img/tip-yunyingshang.b64.txt"
  },
  {
   "time": "12-19 10:45",

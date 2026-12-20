@@ -53,7 +53,8 @@
    {
     "t": "签到红包",
     "c": "orange",
-    "u": "https://s.click.taobao.com/PiBuYog"
+    "u": "https://s.click.taobao.com/PiBuYog",
+    "n": "签到领现金"
    },
    {
     "t": "天天红包",
@@ -88,11 +89,12 @@
    },
    {
     "t": "拍拍乐",
-    "u": "https://fe.m.taobao.com/app/asr-pages-cloud/plt-ppl-daily-2026/home?wh_weex=true&weex_mode=dom&_wx_statusbar_hidden=true&wx_navbar_hidden=true&_starLinkIdKey_=4324&largescreenstyle=fullscreen&pssource=share&sourceType=other&suid=2783c6eb-31d9-4e2b-a20d-38ba7149d1c6&ut_sk=1.Z3XXi39bbXMDAKQ0bRzYLGhd_21646297_1793338895895.Copy.paipaile_cash&sm=6e7e15"
+    "u": "https://fe.m.taobao.com/app/asr-pages-cloud/plt-ppl-daily-2026/home?wh_weex=true&weex_mode=dom&_wx_statusbar_hidden=true&wx_navbar_hidden=true&_starLinkIdKey_=4324&largescreenstyle=fullscreen&pssource=share&sourceType=other&suid=2783c6eb-31d9-4e2b-a20d-38ba7149d1c6&ut_sk=1.Z3XXi39bbXMDAKQ0bRzYLGhd_21646297_1793338895895.Copy.paipaile_cash&sm=6e7e15",
+    "n": "现金"
    },
    {
     "t": "淘出666",
-    "n": "淘宝搜索口令",
+    "n": "无门槛 · 淘宝搜索口令",
     "u": "https://s.m.taobao.com/h5?q=%E6%B7%98%E5%87%BA666"
    },
    {
@@ -109,7 +111,8 @@
    },
    {
     "t": "百亿补贴",
-    "u": "https://s.click.taobao.com/GccGrhg"
+    "u": "https://s.click.taobao.com/GccGrhg",
+    "n": "百补10等放水"
    },
    {
     "t": "签到领元宝",
@@ -135,7 +138,8 @@
    {
     "t": "秒杀红包1",
     "c": "pink",
-    "u": "https://s.click.taobao.com/MVaeTog"
+    "u": "https://s.click.taobao.com/MVaeTog",
+    "n": "进入后停留等弹窗"
    },
    {
     "t": "秒杀红包2",
@@ -175,7 +179,8 @@
    {
     "t": "猫超省钱购",
     "c": "orange",
-    "u": "https://m.tb.cn/h.jujKvkQ"
+    "u": "https://m.tb.cn/h.jujKvkQ",
+    "n": "猫超省钱购"
    },
    {
     "t": "喵超红包",
@@ -185,7 +190,8 @@
    {
     "t": "1.81秒杀入口",
     "c": "orange",
-    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/xsms-waitou-b/home?spm=a2141.7631565.tbshopmod-series_title_link.0&disableNav=YES&disableProgress=YES"
+    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/xsms-waitou-b/home?spm=a2141.7631565.tbshopmod-series_title_link.0&disableNav=YES&disableProgress=YES",
+    "n": "低至0.79"
    },
    {
     "t": "视频红包",
@@ -220,7 +226,8 @@
    {
     "t": "砸蛋",
     "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/tbms-smashing-eggs/home?disableNav=YES&disableProgress=YES",
-    "c": "orange"
+    "c": "orange",
+    "n": "砸蛋领红包"
    },
    {
     "t": "无门槛红包",
@@ -423,12 +430,14 @@
    {
     "t": "淘金币",
     "c": "pink",
-    "u": "https://m.tb.cn/h.jwQyBog"
+    "u": "https://m.tb.cn/h.jwQyBog",
+    "n": "每日领淘金币"
    },
    {
     "t": "惊喜红包",
     "c": "pink",
-    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/tjb-ssr/home?spma=farm&spmb=xsmslqzx&strategyCode=295c4edb11a04a1f9ca4a89b820f093f&channel=lafite_benefit_farm&benefitCode=67334df530bf426496405988ee379cde&popStrategyCode=firstTimeSecondKill&directIssue=true&disableNav=YES&disableProgress=YES"
+    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/tjb-ssr/home?spma=farm&spmb=xsmslqzx&strategyCode=295c4edb11a04a1f9ca4a89b820f093f&channel=lafite_benefit_farm&benefitCode=67334df530bf426496405988ee379cde&popStrategyCode=firstTimeSecondKill&directIssue=true&disableNav=YES&disableProgress=YES",
+    "n": "秒杀惊喜红包"
    },
    {
     "t": "秒杀红包",
@@ -476,6 +485,11 @@
     "t": "会员中心",
     "u": "https://pages.tmall.com/wow/tmall-supermarket/act/tmall-huiyuan-home?disableNav=YES&disableProgress=YES&status_bar_transparent=true",
     "n": "秒杀券"
+   },
+   {
+    "t": "超值领免单",
+    "n": "暂无",
+    "u": "https://market.m.taobao.com/app/starlink/wakeup-transit/pages/download?star_id=5996&slk_force_set_request=true&targetUrl=https%3A%2F%2Fpages-fast.m.taobao.com%2Fwow%2Fz%2Fhdwk%2Ffarm-ssr%2Fbargain-backflow%3FdisableNav%3DYES%26hd_from%3Dshare_task"
    }
   ]
  },

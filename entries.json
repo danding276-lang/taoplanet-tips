@@ -140,17 +140,14 @@
    {
     "t": "秒杀红包2",
     "c": "pink",
-    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/tbms-cooperation/changeMind?x-ssr=true&forceThemis=true&disableNav=YES&x-preload=true&disableProgress=true&x-sec=wua&asac=2A24229CRW8AFXDCFEMN20&status_bar_transparent=true&uniInfoNumber=bzJJUzl3LXR1dms2bmhwVUdJRG94RFJ2WU9CUXRibXM"
+    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/tbms-cooperation/changeMind?x-ssr=true&forceThemis=true&disableNav=YES&x-preload=true&disableProgress=true&x-sec=wua&asac=2A24229CRW8AFXDCFEMN20&status_bar_transparent=true&uniInfoNumber=bzJJUzl3LXR1dms2bmhwVUdJRG94RFJ2WU9CUXRibXM",
+    "n": "合作投放页"
    },
    {
     "t": "秒杀红包3",
     "c": "pink",
-    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/xsms-waitou-b/home?disableNav=YES&disableProgress=YES"
-   },
-   {
-    "t": "秒杀红包4",
-    "c": "orange",
-    "u": "https://m.tb.cn/h.jEX0k1T"
+    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/xsms-waitou-b/home?disableNav=YES&disableProgress=YES",
+    "n": "低至0.79"
    },
    {
     "t": "天猫一元",
@@ -181,12 +178,6 @@
     "t": "喵超红包",
     "c": "orange",
     "u": "https://m.tb.cn/h.jFpePz6"
-   },
-   {
-    "t": "1.81秒杀入口",
-    "c": "orange",
-    "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/xsms-waitou-b/home?spm=a2141.7631565.tbshopmod-series_title_link.0&disableNav=YES&disableProgress=YES",
-    "n": "低至0.79"
    },
    {
     "t": "视频红包",
@@ -400,7 +391,8 @@
    {
     "t": "秒杀红包",
     "c": "pink",
-    "u": "https://pages.tmall.com/wow/z/hdwk/farm-ssr/chm-new?disableNav=YES&disableProgress=YES"
+    "u": "https://pages.tmall.com/wow/z/hdwk/farm-ssr/chm-new?disableNav=YES&disableProgress=YES",
+    "n": "芭芭农场超惠买"
    },
    {
     "t": "一键退会",

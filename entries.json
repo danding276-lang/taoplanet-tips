@@ -25,10 +25,6 @@
    {
     "t": "阳光兑换",
     "u": "https://web.m.taobao.com/app/tmall-wireless/tmall_farm_other/rewards?disableNav=YES"
-   },
-   {
-    "t": "订单列表",
-    "u": "https://market.m.taobao.com/app/dinamic/order-list/index.html?disableNav=YES&disableProgress=YES"
    }
   ]
  },
@@ -270,12 +266,6 @@
     "t": "秒杀4.3W",
     "c": "pink",
     "u": "https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/tbms-cooperation/home?x-ssr=true&forceThemis=true&disableNav=YES&x-preload=true&disableProgress=true&x-sec=wua&asac=2A24229CRW8AFXDCFEMN20&scene=wt&spma=farm&spmb=46023237&taskFrom=wulengjing&taskhubType=taskhubcc&prismTrace=101028&farmMemkv=true&memkvKey=7506_1795756528978&hd_from_id=100085&deliveryId=70424&implId=other_1426_3235046_70424_0&sceneId=7506&originQueryId=2147823217957564626378986e1f0c&spm=farm.13840689.tasklist-pentaprism.70424&spm=a2141.7631565.tbshopmod-photo_retouch.3&spm=a2141.7631565.tbshopmod-photo_retouch.6&spm=a2141.7631565.tbshopmod-photo_retouch.5&spm=a2141.7631565.tbshopmod-photo_retouch.1"
-   },
-   {
-    "t": "阳光红包",
-    "u": "https://pages-fast.m.taobao.com/wow/z/hdwk/farm-ssr/babanongchang?disableNav=YES&disableProgress=YES&status_bar_transparent=true&farmHome=1&sunshineRedPacket=10",
-    "n": "10点",
-    "c": "pink"
    }
   ]
  },

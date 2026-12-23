@@ -316,12 +316,14 @@
    {
     "t": "天猫超市卡10W",
     "c": "orange",
-    "u": "https://ku.m.taobao.com/paipaile/result.html?disableNav=YES&status_bar_transparent=true&hdSecurity=1&k_use_porder=1&prismTrace=75081&activityId=100085&hd_from_id=100085&deliveryId=75081&sceneId=7980&from=mp_input&keyword=%E7%8C%AB%E8%B6%85%E5%8D%A1"
+    "u": "https://ku.m.taobao.com/paipaile/result.html?disableNav=YES&status_bar_transparent=true&hdSecurity=1&k_use_porder=1&prismTrace=75081&activityId=100085&hd_from_id=100085&deliveryId=75081&sceneId=7980&from=mp_input&keyword=%E7%8C%AB%E8%B6%85%E5%8D%A1",
+    "n": "需0点刷"
    },
    {
     "t": "京东E卡10W",
     "c": "orange",
-    "u": "https://ku.m.taobao.com/paipaile/result.html?disableNav=YES&status_bar_transparent=true&hdSecurity=1&k_use_porder=1&prismTrace=75081&activityId=100085&hd_from_id=100085&deliveryId=75081&sceneId=7980&from=mp_input&keyword=%E4%BA%AC%E4%B8%9Ce%E5%8D%A1"
+    "u": "https://ku.m.taobao.com/paipaile/result.html?disableNav=YES&status_bar_transparent=true&hdSecurity=1&k_use_porder=1&prismTrace=75081&activityId=100085&hd_from_id=100085&deliveryId=75081&sceneId=7980&from=mp_input&keyword=%E4%BA%AC%E4%B8%9Ce%E5%8D%A1",
+    "n": "需0点刷"
    },
    {
     "t": "漫花10W",
